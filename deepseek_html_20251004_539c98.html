@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Days Countdown</title>
+    <meta name="theme-color" content="#667eea">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Days Countdown</h1>
+            <p>Track your important dates</p>
+        </header>
+
+        <div class="countdown-card">
+            <div class="input-section">
+                <input type="text" id="eventName" placeholder="Event name">
+                <input type="date" id="targetDate">
+                <button id="startCountdown">Start Countdown</button>
+            </div>
+
+            <div class="display-section hidden">
+                <h2 id="currentEvent">My Event</h2>
+                <div class="countdown-display">
+                    <div class="time-unit">
+                        <span id="days">0</span>
+                        <small>Days</small>
+                    </div>
+                </div>
+                <p id="countdownMessage"></p>
+                <button id="resetBtn">New Countdown</button>
+            </div>
+        </div>
+
+        <div class="saved-events">
+            <h3>Saved Events</h3>
+            <div id="eventsList"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
